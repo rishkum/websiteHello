@@ -1,0 +1,9 @@
+<div class="projects">
+{{ range . }}
+  <article>
+    <h3>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</h3>
+    <p>{{ .summary }}</p>
+    <p class="meta">{{ .status }}{{ with .source }} &middot; <a href="{{ . }}">Source</a>{{ end }}</p>
+  </article>
+{{ end }}
+</div>

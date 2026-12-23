@@ -1,0 +1,24 @@
+- name: A simulation framework for sterling money market funds
+  art: fund
+  summary: >-
+    How much cash could investors pull out before a money market fund breaks? The
+    timing of withdrawals matters as much as their size, and holding more
+    liquid assets helps, up to a point.
+  status: Bank of England Staff Working Paper No. 1,177, March 2026
+  url: https://www.bankofengland.co.uk/working-paper/2026/a-simulation-framework-for-sterling-money-market-funds
+- name: Enhancing surveillance of risks in market-based finance
+  art: web
+  summary: >-
+    Hedge funds, money market funds and dealers are tangled together, and the
+    data on them is scattered. This box sets out how the Bank joins the data
+    up to see risks across the whole system. I was one of the contributors.
+  status: Box B, Bank of England Financial Stability Report, July 2026
+  url: https://www.bankofengland.co.uk/financial-stability-report/2026/july-2026#:~:text=Box%20B%3A%20Enhancing%20surveillance
+- name: Deep learning model fragility and implications for financial stability and regulation
+  art: fork
+  summary: >-
+    Train the same model on the same data, change one small setting, and see
+    whether it still gives the same answer for the same reasons. With eight
+    co-authors.
+  status: Bank of England Staff Working Paper No. 1,038, September 2023
+  url: https://www.bankofengland.co.uk/working-paper/2023/deep-learning-model-fragility-implications-for-financial-stability-regulation

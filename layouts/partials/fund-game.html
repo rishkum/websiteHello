@@ -1,0 +1,13 @@
+<figure class="market game" id="fund-game">
+  <figcaption><b>Break the fund.</b> Investors want their money back over five days. Can the fund pay them?</figcaption>
+  <div class="presets"><button type="button" data-w="15" data-f="10" data-b="40">Quiet Tuesday</button><button type="button" data-w="30" data-f="80" data-b="40">Bad rumour</button><button type="button" data-w="30" data-f="80" data-b="60">Bad rumour, big buffer</button><button type="button" data-w="60" data-f="100" data-b="40">Everyone at once</button></div>
+  <svg id="fund-chart" viewBox="0 0 640 260" role="img" aria-label="Bars show money withdrawn by each day. The line shows the cash the fund can reach by then."></svg>
+  <p class="key"><span class="k-out">Withdrawn so far</span><span class="k-cash">Cash within reach</span></p>
+  <div class="controls">
+    <label for="fw">Investors want <span id="fw-v">30% of the fund</span></label><input id="fw" type="range" min="5" max="65" value="30">
+    <label for="ff">Panic <span id="ff-v">fairly spread out</span></label><input id="ff" type="range" min="0" max="100" value="40">
+    <label for="fb">Liquid buffer <span id="fb-v">40% of the fund</span></label><input id="fb" type="range" min="20" max="65" value="40">
+  </div>
+  <p id="fund-says" class="readout" aria-live="polite"></p>
+  <p class="meta">A toy for intuition, not the model in my paper or a comment on any real fund. It assumes 10% of the fund is cash from the start, and the rest of the buffer turns into cash evenly over five days.</p>
+</figure>

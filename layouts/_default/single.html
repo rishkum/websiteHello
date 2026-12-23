@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "post" }}<p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>{{ end }}
+  <div class="prose">{{ .Content }}</div>
+  {{ if eq .Section "post" }}
+  {{ with .Params.tags }}<p class="meta tags">{{ range . }}<a href="{{ printf "tags/%s/" (urlize .) | relURL }}">#{{ . }}</a> {{ end }}</p>{{ end }}
+  <script src="https://utteranc.es/client.js" repo="rishkum/websiteHello" issue-term="title" label="comments 💬" theme="preferred-color-scheme" crossorigin="anonymous" async></script>
+  {{ end }}
+</article>
+{{ end }}

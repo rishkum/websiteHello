@@ -1,0 +1,14 @@
+- name: ldgr
+  summary: >-
+    Decisions as code. Git remembers what changed; ldgr remembers why. It records
+    the prompts and choices behind AI-written code, so reviewers can read the
+    reasoning instead of thousands of generated lines.
+  status: Command line, VS Code and Claude Code. Private for now
+- name: Vibe Analysis
+  summary: >-
+    A practical guide to AI-assisted data analysis: how to get
+    the speed of AI-written code without publishing a number that looks
+    plausible and is wrong.
+  status: Free online book
+  url: https://rishkum.github.io/vibe-analysis/
+  source: https://github.com/rishkum/vibe-analysis

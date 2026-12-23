@@ -15,3 +15,14 @@ command = 'hugo -F -b $DEPLOY_PRIME_URL'
 [context.production]
 [context.production.environment]
 HUGO_ENV = 'production'
+
+# The theme's demo posts used to live under /posts/
+[[redirects]]
+from = "/posts/index.xml"
+to = "/post/index.xml"
+status = 301
+
+[[redirects]]
+from = "/posts/*"
+to = "/post/"
+status = 301

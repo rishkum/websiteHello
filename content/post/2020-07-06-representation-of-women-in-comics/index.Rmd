@@ -13,6 +13,7 @@ tags:
   - Comics
   - Femalesin comics
 images: ~
+description: "Three charts on women in comics, for TidyTuesday."
 ---
 
 ![](/post/2020-07-06-representation-of-women-in-comics_files/bechdel1.png)

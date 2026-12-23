@@ -1,87 +1,48 @@
-baseurl      = "/"
+baseURL      = "https://rishabhkumar.co.uk/"
 title        = "Rishabh Kumar"
-languageCode = "en-us"
+languageCode = "en-gb"
 theme        = "hello-friend-ng"
-enableEmoji = true
-
+enableEmoji  = true
+copyright    = "Rishabh Kumar"
+ignoreFiles  = ["\\.Rmd$", "\\.icloud$", "_cache$"]
 
 [params]
-  dateform        = "Jan 2, 2006"
-  dateformShort   = "Jan 2"
-  dateformNum     = "2006-01-02"
-  dateformNumTime = "2006-01-02 15:04 -0700"
-  disqusShortname = "rishabhkumar"
+  role        = "Lead data scientist at the Bank of England"
+  description = "Rishabh Kumar: lead data scientist at the Bank of England. Economics, behavioural science and code."
+  email       = "kumarrishabh14@hotmail.com"
 
-  # Subtitle for home
-  homeSubtitle = "Decision and Data Scientist"
-
-  # Set disableReadOtherPosts to true in order to hide the links to other posts.
-  disableReadOtherPosts = false
-
-  # Metadata mostly used in document's head
-  description = "My new homepage or blog"
-  keywords = "homepage, blog"
-  images = [""]
-
-  # Directory name of your blog content (default is `content/posts`)
-  contentTypeName = "posts"
-
-  # Default theme "light" or "dark"
-  defaultTheme = "dark"
-  
-  
-  # Social icons
   [[params.social]]
-    name = "twitter"
+    name = "GitHub"
+    url  = "https://github.com/rishkum"
+  [[params.social]]
+    name = "LinkedIn"
+    url  = "https://www.linkedin.com/in/rishabhkumar1/"
+  [[params.social]]
+    name = "Twitter"
     url  = "https://twitter.com/rishabhkumar_"
 
-  [[params.social]]
-    name = "email"
-    url  = "mailto:kumarrishabh14@hotmail.com"
-
-  [[params.social]]
-    name = "github"
-    url  = "https://github.com/rishkum"
-
-  [[params.social]]
-    name = "linkedin"
-    url  = "https://www.linkedin.com/in/rishabhkumar1/"
-
+[markup.goldmark.renderer]
+  # Some older posts use raw <img> tags
+  unsafe = true
 
 [taxonomies]
   tag      = "tags"
   category = "categories"
 
-[languages]
-  [languages.en]
-    title = "Rishabh Kumar"
-    subtitle = "Decision and Data Scientist"
-    keywords = ""
-    copyright = '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">Copyright Rishabh Kumar </a>'
-    readOtherPosts = "Read other posts"
-
-    [languages.en.params.logo]
-      logoText = "Home"
-      logoHomeLink = "/"
-    # or
-    #
-    # path = "/img/your-example-logo.svg"
-    # alt = "Your example logo alt text"
-
-
 [menu]
-  # And you can even create generic menu
   [[menu.main]]
-    identifier = "blog"
-    name       = "Blog"
-    url        = "/post"
-    
+    name   = "About"
+    url    = "/about/"
+    weight = 4
   [[menu.main]]
-    identifier = "About"
-    name       = "About me"
-    url        = "/about"
-    
+    name   = "Research"
+    url    = "/research/"
+    weight = 1
   [[menu.main]]
-    identifier = "Projects"
-    name       = "Projects"
-    url        = "/post"
+    name   = "Projects"
+    url    = "/projects/"
+    weight = 2
+  [[menu.main]]
+    name   = "Blog"
+    url    = "/post/"
+    weight = 3

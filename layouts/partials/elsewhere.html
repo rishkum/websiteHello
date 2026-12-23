@@ -1,0 +1,2 @@
+{{ range site.Data.elsewhere }}<li><time>{{ .date }}</time><div><a href="{{ .url }}">{{ .title }}</a> <span class="kind">{{ .type }}</span><p>{{ .note }}</p></div></li>
+{{ end }}

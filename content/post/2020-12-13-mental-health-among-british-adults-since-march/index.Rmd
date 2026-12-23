@@ -12,6 +12,7 @@ tags:
   - data visualisation
 comments: no
 images: ~
+description: "Charting mental health in Britain during the pandemic."
 ---
 
 

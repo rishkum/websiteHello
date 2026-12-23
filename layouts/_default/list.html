@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1>{{ if eq .Section "post" }}Blog{{ else }}{{ .Title }}{{ end }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+{{ if eq .Section "post" }}<p class="topics">{{ range site.Taxonomies.categories.ByCount }}{{ if ge .Count 2 }}<a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>{{ .Count }}</span></a>{{ end }}{{ end }}</p>{{ end }}
+<ul class="list">{{ range .Pages.ByDate.Reverse }}{{ if .IsPage }}{{ partial "row.html" . }}{{ else }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
+{{ if eq .Section "post" }}<h2>Elsewhere</h2><ul class="list">{{ partial "elsewhere.html" . }}</ul>{{ end }}
+{{ end }}

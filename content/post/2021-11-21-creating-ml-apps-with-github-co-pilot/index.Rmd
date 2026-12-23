@@ -17,6 +17,7 @@ tags:
   - Automation
 comments: yes
 images: ~
+description: "First impressions of an AI pair programmer, from the beta."
 ---
 
 Recently I got hold of a beta version of GitHub co-pilot. [GitHub Copilot](https://copilot.github.com) is an AI pair programmer that helps you write code faster and with less work. GitHub Copilot draws context from comments and code, and suggests individual lines and whole functions instantly. GitHub Copilot is powered by OpenAI Codex, a new AI system created by OpenAI. 
@@ -24,7 +25,7 @@ Recently I got hold of a beta version of GitHub co-pilot. [GitHub Copilot](https
 It really feels quite magical to use. please see the gif below.
 
 ## How good is it?
-According to Github: The model got their requests right about 43% of the time on the first try, and 57% of the time when allowed 10 attempts. And it’s getting smarter all the time. In my experience it was right about 70% right when allowed just 2 attempts.
+According to Github: The model got their requests right about 43% of the time on the first try, and 57% of the time when allowed 10 attempts. And it’s getting smarter all the time. In my experience it was right about 70% of the time when allowed just 2 attempts.
 
 ## This looks super cool:
 
@@ -40,7 +41,7 @@ A language model is trained to guess missing words in a piece of text. The tradi
 - I want to eat hot ______
 - Today was a hot _____
 
-Knowing that in one case “hot day” is correct, but also knowing in another that “hot food” is correct, requires reading and (to some extent) understanding the whole sentence. The Codex language model learns to guess missing symbols in programming code, so it has to learn a lot about the structure and meaning of computer code. This ability is a feature of foundationals language models like BERT and GPTs.
+Knowing that in one case “hot day” is correct, but also knowing in another that “hot food” is correct, requires reading and (to some extent) understanding the whole sentence. The Codex language model learns to guess missing symbols in programming code, so it has to learn a lot about the structure and meaning of computer code. This ability is a feature of foundational language models like BERT and GPTs.
 
 ## Pros and cons
 
@@ -58,7 +59,7 @@ Knowing that in one case “hot day” is correct, but also knowing in another t
 - Human cognitive biases can also creep in. Namely: [automation bias](https://www.paconsulting.com/insights/what-is-automation-bias-how-to-prevent/) and [anchoring bias](https://thedecisionlab.com/biases/anchoring-bias/)
 
 ## Automation taking automator's job?
-I think not. Coding is not a manual process like assembling cars. Nevertheless there are some similarities - for example if you were to classify text there are some common steps (generating word embeddings); still coding requires  creativity and flexibility from the coder. Having a tool like this would be having an assistant like R2D2 from Star Wars. The co-pilot can give you very useful suggestions but they would need the the pilot's creativity to make an impact.
+I think not. Coding is not a manual process like assembling cars. Nevertheless there are some similarities - for example if you were to classify text there are some common steps (generating word embeddings); still coding requires  creativity and flexibility from the coder. Having a tool like this would be having an assistant like R2D2 from Star Wars. The co-pilot can give you very useful suggestions but they would need the pilot's creativity to make an impact.
 
 # Where can we use this?
 

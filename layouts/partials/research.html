@@ -1,0 +1,8 @@
+<div class="papers">
+{{ range site.Data.research }}
+  <article>
+    <div><h3><a href="{{ .url | safeURL }}">{{ .name }}</a></h3><p>{{ .summary }}</p><p class="meta">{{ .status }}</p></div>
+    {{ partial (printf "art/%s.html" .art) . }}
+  </article>
+{{ end }}
+</div>
