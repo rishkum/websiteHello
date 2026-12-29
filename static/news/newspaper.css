@@ -1,0 +1,99 @@
+/* Newspaper look: same content, printed page. Leads with the story, not the greeting. */
+@font-face{font-family:Nameplate;src:url(fonts/unifrakturcook-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Caslon Condensed";src:url(fonts/libre-caslon-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+[data-look=newspaper]{--ink:#1b1a18;--red:#b51a16;--paper:#ecebe6;--card:transparent;--radius:0;
+  --body:Newsreader,Georgia,serif;--head:"Caslon Condensed","Times New Roman",serif}
+[data-look=newspaper] body{background:var(--paper);font-weight:400;font-size:18px;line-height:1.42}
+[data-look=newspaper] .news-only{display:block}
+[data-look=newspaper] .mag-only{display:none}
+[data-look=newspaper] h1,[data-look=newspaper] h2,[data-look=newspaper] h3,[data-look=newspaper] .fig{font-weight:700;font-stretch:normal}
+[data-look=newspaper] section,[data-look=newspaper] .mast,[data-look=newspaper] .samples{background:var(--paper);color:var(--ink)}
+[data-look=newspaper] section{padding-top:22px;padding-bottom:26px}
+[data-look=newspaper] button,[data-look=newspaper] .btn,[data-look=newspaper] input,[data-look=newspaper] select,[data-look=newspaper] textarea{border-radius:0;border-width:1px}
+[data-look=newspaper] input,[data-look=newspaper] select,[data-look=newspaper] textarea{background:#fff}
+[data-look=newspaper] .quiet{border:0}
+[data-look=newspaper] .chip{border-width:1px;border-radius:0;color:var(--red);font-size:14px}
+
+[data-look=newspaper] .nameplate{font:700 56px/1 Nameplate,Georgia,serif;text-align:center;padding:4px 0 12px;white-space:nowrap}
+[data-look=newspaper] .mast-row{border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding:3px 0}
+[data-look=newspaper] .date{font-weight:400;font-size:16px}
+[data-look=newspaper] .looks{border:0;border-radius:0}
+
+[data-look=newspaper] .cover-text{display:flex;flex-direction:column;align-items:flex-start}
+[data-look=newspaper] .hook{order:1;margin:0;max-width:none}
+[data-look=newspaper] .hook b{font:700 60px/1.04 var(--head);margin:8px 0 12px;text-wrap:balance}
+[data-look=newspaper] .hook p{font-size:20px}
+[data-look=newspaper] .cover h1{order:2;font-size:27px;line-height:1.1;max-width:none;width:100%;margin-top:18px;padding-top:14px;border-top:1px solid var(--ink)}
+[data-look=newspaper] .count{order:3;margin-top:14px;font-weight:400}
+[data-look=newspaper] .count .fig{font-size:76px;color:var(--red)}
+[data-look=newspaper] .cover .row{display:none}
+[data-look=newspaper] .cover{display:flex;flex-direction:column}
+[data-look=newspaper] .plate{order:-1;width:100%;margin-bottom:14px}
+[data-look=newspaper] .art{height:auto;margin:0;border:1px solid var(--ink)}
+
+[data-look=newspaper] .today .in,[data-look=newspaper] .goals .in,[data-look=newspaper] .end .in{position:relative}
+[data-look=newspaper] h2{font-size:44px;border-top:4px solid var(--ink);padding-top:12px}
+[data-look=newspaper] h2::before{content:"";display:block;border-top:1px solid var(--ink);margin:-9px 0 12px}
+[data-look=newspaper] .task,[data-look=newspaper] .add{padding:16px 0;margin:0;border-bottom:1px solid var(--ink)}
+[data-look=newspaper] .task-head input{border-radius:0;border-width:2px}
+[data-look=newspaper] .task-head input:checked{background:var(--red);border-color:var(--red)}
+[data-look=newspaper] .task-head label{font-weight:400}
+[data-look=newspaper] .task-head label b{font:700 28px/1.05 var(--head)}
+[data-look=newspaper] .late{background:none;border-left:4px solid var(--red);border-radius:0;padding:2px 0 2px 12px;font-size:17px}
+[data-look=newspaper] .edit,[data-look=newspaper] .list li{border-width:1px}
+[data-look=newspaper] .add{border:0}
+[data-look=newspaper] .wins{background:none;padding:0}
+[data-look=newspaper] .winline{font-weight:400}
+[data-look=newspaper] .winline .fig{font-size:76px;color:var(--red)}
+[data-look=newspaper] .card{background:none;border-radius:0;border-top:4px solid var(--ink);padding:12px 0 0;min-height:0}
+[data-look=newspaper] .card h3{font-size:32px;line-height:1.04;margin:12px 0}
+[data-look=newspaper] .card .fig{color:var(--red);font-size:84px;margin:12px 0 4px}
+[data-look=newspaper] .card .fig.long{font-size:60px}
+[data-look=newspaper] .pull{font:700 26px/1.12 var(--head);color:var(--red);margin-top:12px}
+[data-look=newspaper] .topic{color:var(--red);font-weight:700}
+[data-look=newspaper] .foot{border-width:1px}
+[data-look=newspaper] .dots i{background:#bdbbb3;border-radius:0}[data-look=newspaper] .dots i.on{background:var(--red)}
+[data-look=newspaper] .failed{border-width:1px}
+[data-look=newspaper] .hn-row .fig{color:var(--red)}
+[data-look=newspaper] .hn-title,[data-look=newspaper] .mail-row b{font:700 24px/1.1 var(--head)}
+[data-look=newspaper] .unread b::before{background:var(--red)}
+[data-look=newspaper] .lead{font:700 28px/1.1 var(--head)}
+[data-look=newspaper] .pickup{background:none;border-left:4px solid var(--red);border-radius:0;padding:2px 0 2px 12px}
+[data-look=newspaper] progress,[data-look=newspaper] .week i{border-width:1px;border-radius:0}
+[data-look=newspaper] progress::-webkit-progress-value{background:var(--red)}
+[data-look=newspaper] progress::-moz-progress-bar{background:var(--red)}
+[data-look=newspaper] .week i.on{background:var(--red)}
+[data-look=newspaper] .question{font:700 34px/1.08 var(--head)}
+[data-look=newspaper] .light{background:var(--ink);border-color:var(--ink);color:#fff}
+[data-look=newspaper] .samples .in{border-top:1px solid var(--ink);padding-top:18px;padding-bottom:10px}
+[data-look=newspaper] #msg{border-radius:0}
+
+[data-look=newspaper] .money .winline .fig.long{font-size:60px}[data-look=newspaper] .headline{border:0;padding:0;font-size:30px;margin:12px 0}[data-look=newspaper] .headline::before{display:none}
+[data-look=newspaper] .item>span b{font-weight:700}
+
+@media(min-width:700px){
+  [data-look=newspaper] .nameplate{font-size:112px}
+  [data-look=newspaper] .hook b{font-size:88px}
+  [data-look=newspaper] .end h2{font-size:64px}
+}
+/* Laptop and sideways iPad: lead story on the left, today's list down the right. */
+@media(min-width:960px){
+  [data-look=newspaper] main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);max-width:1180px;margin:0 auto;padding:0 36px}
+  [data-look=newspaper] .mast .in{max-width:1180px}
+  [data-look=newspaper] main .in{padding-left:0;padding-right:0;max-width:none}
+  [data-look=newspaper] .cover{padding-right:28px;border-right:1px solid var(--ink);margin:22px 0 26px;padding-top:0;padding-bottom:0}
+  [data-look=newspaper] .today{padding-left:28px}
+  [data-look=newspaper] .today h2{border-top:0;padding-top:0}
+  [data-look=newspaper] .today h2::before{display:none}
+  [data-look=newspaper] .tasks{display:block}
+  /* A printed page has columns, not a carousel. */
+  [data-look=newspaper] .rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:28px;padding:20px 0 0;overflow:visible}
+  [data-look=newspaper] .card{max-width:none;margin:0}
+  [data-look=newspaper] .card:first-child{grid-column:span 2}
+  [data-look=newspaper] .card:first-child h3{font-size:52px}
+  [data-look=newspaper] #rail-nav{display:none}
+  [data-look=newspaper] .mail,[data-look=newspaper] .stories,[data-look=newspaper] .hn,[data-look=newspaper] .money,[data-look=newspaper] .book,[data-look=newspaper] .goals,[data-look=newspaper] .end,[data-look=newspaper] .signout,[data-look=newspaper] .samples{grid-column:1/-1}
+  [data-look=newspaper] main.work,[data-look=newspaper] main.settings{display:block}
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-look="magazine">
+<head>
+<meta charset="utf-8">
+<title>Morning news</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/news/icon.svg" type="image/svg+xml">
+<script src="/news/look.js"></script>
+<link rel="stylesheet" href="/news/base.css">
+<link rel="stylesheet" href="/news/newspaper.css">
+</head>
+<body class="login">
+<main class="work">
+<section class="cover" id="door"><div class="in">
+  <h1>Morning news</h1>
+  <form id="open" class="signin">
+    <p id="problem" role="alert"></p>
+    <label for="password">Password</label>
+    <input id="password" type="password" required autocomplete="current-password">
+    <button class="fill" id="go">Open</button>
+  </form>
+</div></section>
+<div id="news" hidden>
+  <section class="stories" aria-labelledby="stories-h"><div class="in">
+    <h1 id="stories-h" tabindex="-1">Stories</h1><p id="prepared" class="sm"></p>
+    <div class="wall" id="wall"></div>
+  </div></section>
+  <section class="hn" aria-labelledby="hn-h"><div class="in"><h2 id="hn-h">Hacker News</h2><ol id="hn" class="list"></ol></div></section>
+  <section class="end"><div class="in"><h2>You’re caught up.</h2></div></section>
+</div>
+</main>
+<noscript><p class="in">This page needs JavaScript turned on.</p></noscript>
+<script src="/news/work.js"></script>
+</body>
+</html>

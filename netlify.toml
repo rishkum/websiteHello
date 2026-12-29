@@ -26,3 +26,19 @@ status = 301
 from = "/posts/*"
 to = "/post/"
 status = 301
+
+# Private news page at /news/. The daily news is one scrambled file on the news-data branch,
+# read from there so that updating it never needs a new deploy.
+[[redirects]]
+from = "/news/news.json"
+to = "https://raw.githubusercontent.com/rishkum/websiteHello/news-data/news.json"
+status = 200
+force = true
+
+[[headers]]
+for = "/news/*"
+[headers.values]
+X-Robots-Tag = "noindex, nofollow"
+X-Content-Type-Options = "nosniff"
+Referrer-Policy = "no-referrer"
+Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
